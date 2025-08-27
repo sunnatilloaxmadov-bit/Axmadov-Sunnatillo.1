@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+.container{
+    max-width: 1140px;
+    width: 100%;
+    margin: auto;
+}
+.navbar_top{
+    width: 100%;
+    height: 65px;
+    background-color: black;
+    color: white;
+}
+.navbar_top_boxs{
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar_map{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.navbar_map_text{
+    font-size: 16px;
+    font-weight: 400;
+}
+.navbar_top_lists{
+    display: flex;
+    gap: 20px;
+}
+.navbar_top_link{
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    transition: 0.5s;
+}
+.navbar_top_link:hover{
+    color: #69CF17BF;
+}
+
+
+/* navbar menu */
+
+.navbar_menu{
+    width: 100%;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    background-color: black;
+}
+.navbar_menu_cards{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.logo{
+    font-size: 36px;
+    font-weight: 700;
+    padding: 12px 18px !important;
+    background-color: #0A9418;
+    border: 4px solid #06600F;
+    text-transform: uppercase;
+    color: white;
+    line-height: 30px;
+    height: max-content;
+}
+.navbar_menu_card_lists{
+    display: flex;
+}
+.navbar_menu_card_link{
+    padding: 22px 14px;
+    color: white;
+    font-size: 18px;
+    font-weight: 400;
+    transition: 0.5s;
+}
+.navbar_menu_card_link:hover{
+    background-color: #69CF17BF;
+}
+
+/* header start */
+.header{
+    width: 100%;
+    position: relative;
+}
+.header_img{
+    width: 100%;
+}
+.header_parda{
+    width: 100%;
+    position: absolute;
+    top: 162px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header_card{}
+
+.header_card_title{
+    color: #69CF17BF;
+    font-family: Raleway;
+    font-size: 72px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: normal;
+}
+.header_card_span{
+    color: #69CF17BF;
+    font-family: Raleway;
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 17px;
+    margin: 18px 0;
+    display: block;
+}
+.header_card_text{
+    color: #fff;
+    font-family: Raleway;
+    font-size: 18px;
+    font-size: normal;
+}
